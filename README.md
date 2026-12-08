@@ -4,7 +4,7 @@ A Streamlit web app that detects personal protective equipment (PPE) on construc
 It uses **YOLO11n fine-tuned on the Ultralytics Construction-PPE dataset**. The app loads the
 fine-tuned weights `weights/best.pt`, not the original COCO `yolo11n.pt`.
 
-**Live demo:** <add your Streamlit Community Cloud URL here>
+**Live demo:** [demo](https://object-detection-yolo-nh6r5lsrdyuychxvwmxsgx.streamlit.app/)
 
 ## Features
 - Upload an image (JPG / PNG / BMP / WEBP) and view the original
