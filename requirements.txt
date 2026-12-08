@@ -1,0 +1,10 @@
+# CPU-only PyTorch wheels keep the Streamlit Community Cloud build small (no CUDA libraries)
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+torchvision
+# Pinned to the version used for training in Colab
+ultralytics==8.4.230
+streamlit>=1.40
+pillow
+numpy
+pandas
